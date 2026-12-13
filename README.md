@@ -1,4 +1,6 @@
-# HomeHive: Smart Home Automation System (Design Patterns in Java)
+# HomeHive
+
+**Smart Home Automation System (Design Patterns in Java)**
 
 A smart home controller in Java that uses **18 design patterns** to manage lights, thermostats, users, support and messaging, plus a catalog of standalone examples of each creational, structural and behavioral pattern.
 
